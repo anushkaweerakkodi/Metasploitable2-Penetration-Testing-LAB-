@@ -67,4 +67,4 @@ Once the session was opened, the following commands were used to verify access:
 
 This lab highlights the critical importance of keeping software updated. The vsftpd 2.3.4 vulnerability allows an attacker to gain full administrative control over a server instantly.
 
-    Disclaimer: This project was created for educational purposes and ethical hacking practice only. Unauthorized hacking is illegal.New Folder
+    Disclaimer: This project was created for educational purposes and ethical hacking practice only. Unauthorized hacking is illegal.
